@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1 id="title">ETA Calculator</h1>
+        <p>Distance(miles):</p>
+        <input type="number" id="inputDistance" class="inputValue" placeholder="Example: 5">
+        <p>Speed(mph):</p>
+        <input type="number" id="inputSpeed" class="inputValue" placeholder="Example: 4">
+        <button id="calculateButton" class="calculate-btn" onclick="calculateResults()">Calculate ETA</button>
+        <div id="results"></div>
+    </div>
+</body>
+</html>
